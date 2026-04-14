@@ -21,9 +21,11 @@ let myPet = {
   breed: "Shih Tzu",
   age:   "9 years"
 };
+let myPet2 = myPet;
+myPet2.name = "Zeus";
 
 let numbers = [1,2,3,4,5,6];
 
-console.log(myPet.age);
+console.log(myPet.name);
 console.log(numbers[5]);
 
